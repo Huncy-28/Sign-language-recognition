@@ -1,0 +1,15 @@
+# Install in the PyCharm virtual environment.
+# Install a CPU-only PyTorch build appropriate for your Python version from:
+# https://pytorch.org/get-started/locally/
+torch
+torchvision
+numpy
+pandas
+opencv-python
+pillow
+scikit-learn
+matplotlib
+pyyaml
+tqdm
+pytest
+psutil
