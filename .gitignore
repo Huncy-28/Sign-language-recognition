@@ -11,3 +11,10 @@ data/processed/
 outputs/checkpoints/
 outputs/logs/
 outputs/reports/
+data/metadata/
+
+# Processed dataset archive
+data/processed_data.zip
+
+# Generated previews
+outputs/preview/
